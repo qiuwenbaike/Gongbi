@@ -1,0 +1,26 @@
+{
+	"@metadata": {
+		"authors": [
+			"ऐक्टिवेटेड्"
+		]
+	},
+	"gongbi-anonymous": "अनाम",
+	"gongbi-loggedinas": "'''$1''' के रूपमे प्रवेश कैल",
+	"gongbi-notloggedin": "सम्प्रवेशित नै",
+	"gongbi-userpage": "{{GENDER:$1|प्रयोगकर्ता}} पन्ना",
+	"gongbi-talkpage": "{{GENDER:$1|प्रयोगकर्ता}} वार्ता",
+	"gongbi-pagelog": "पन्ना सूचिका",
+	"gongbi-more": "आउ",
+	"gongbi-sitetools": "विकि उपकरण",
+	"gongbi-pageactions": "पन्ना उपकरण",
+	"gongbi-userpagetools": "प्रयोगकर्ता पन्ना उपकरण",
+	"gongbi-action-addsection": "नया विषय",
+	"gongbi-view-view": "पढ़थिन",
+	"gongbi-pagemisc": "अधिक",
+	"gongbi-namespaces": "नामस्थान",
+	"gongbi-pagetools": "पन्ना क्रिया",
+	"gongbi-languages": "भाषा",
+	"gongbi-projects": "अन्य परियोजना",
+	"gongbi-view-history": "इतिहास",
+	"gongbi-action-undelete": "{{PLURAL:$1|एगो हटावल|$1 हटावल}} परिवर्तन वापिस लौथिन"
+}
