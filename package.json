@@ -20,7 +20,7 @@
 		"globals": "^17.15.1",
 		"grunt": "1.6.3",
 		"grunt-banana-checker": "0.13.0",
-		"grunt-eslint": "24.3.0",
+		"grunt-eslint": "27.0.0",
 		"grunt-stylelint": "^0.22.0",
 		"stylelint": "^18.3.0",
 		"stylelint-config-wikimedia": "^0.21.1",
